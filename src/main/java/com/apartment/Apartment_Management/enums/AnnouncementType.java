@@ -1,4 +1,4 @@
-package com.apartment.Apartment_Management.Enum;
+package com.apartment.Apartment_Management.enums;
 
 public enum AnnouncementType
 {
